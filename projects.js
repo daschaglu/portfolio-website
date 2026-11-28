@@ -138,7 +138,7 @@ const projects = [
     width: 45,
     caption: "PEAK Store",
     description: "Social media designs for PEAK Store.",
-    media: ["images/peak-social-ride.jpg", "images/peak-social-ride-2.jpg", "images/peak-running-club.jpg", "images/magliano-cover.jpg"],
+    media: ["images/magliano-cover.jpg", "images/things.jpg", "images/peak-social-ride.jpg", "images/peak-social-ride-2.jpg", "images/peak-running-club.jpg"],
   },
 
   {
