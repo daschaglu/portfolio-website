@@ -17,6 +17,23 @@ const projects = [
     caption: "Poster design for Reality Design Day at KABK",
     media: ["images/RDD-Poster-Web.jpg"],
   },
+
+  {
+    category: "editorial",
+    width: 40,
+    caption: "Lotty Rosenfeld: Esta Linéa es mi Arma",
+    description: "This publication weaves personal memory with public gesture, tracing the Rosenfeld family’s journey from Jewish bourgeois life in Breslau through exile to a new beginning in Chile. It shows why Rosenfeld’s white line was more than a sign—it was a powerful weapon of resistance. Designed in collaboration with Marius Schwarz.",
+    media: [
+      "images/lotty-1.jpg", 
+      "images/lotty-3.jpg",
+      "images/lotty-4.jpg", 
+      "images/lotty-5.jpg",
+      "images/lotty-6.jpg", 
+      "images/lotty-2.jpg"
+    ],
+  },
+
+
   {
     category: "editorial",
     width: 35,
