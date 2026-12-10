@@ -147,7 +147,7 @@ const projects = [
     width: 45,
     caption: "Alternativa Film Project",
     description: "Designs for Alternativa Film Project.",
-    media: ["images/alternativa-logo.jpg", "images/cu-li-1.jpg", "images/alternativa-prints.jpg", "images/DSC_8025.jpg", "videos/ny-card-post-final-blue.mp4"],
+    media: ["images/alternativa-logo.jpg", "images/cu-li-1.jpg", "images/alternativa-prints.jpg", "images/alternativa-posters.jpg", "videos/ny-card-post-final-blue.mp4"],
   },
 
   {
